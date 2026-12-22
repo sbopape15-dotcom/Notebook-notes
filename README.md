@@ -1,2 +1,2 @@
 # Notebook-notes
-Notes 
+Notes taken in class
